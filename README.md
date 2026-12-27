@@ -25,7 +25,15 @@ Roles and Authority Matrix for this project is below:
 | Start a consensus call | Chair | not applicable | issues in the issue tracker and/or minutes referenced in the pull request | not applicable |
 | Record ratification | Chair | this depends on the working group policy from the standards body | tag vX.Y.Z on main with signed `RELEASE.md` and all minutes cited | None |
 
+Summary of the way GitHub sets up Permissions
 
+| GitHub Role | Technical Capabilities | Governance Implications |
+| --- | --- | --- |
+| Read | View issues, code, discussions | Observer; may be used for legal/public review or candidate on-boarding |
+| Triage | Label issues/PRs, manage issues | Can classify proposals and route discussion; useful for editorial gatekeepers |
+| Write | Commit code, open PRs, push branches | Contributor; must follow templates, labeling rules, and DCO/CLA compliance |
+| Maintain | Merge PRs, manage branches, edit workflow | Maintainer; responsible for enforcing CODEOWNERS, branch protections, and PR readiness |
+| Admin | Full access including repo settings | Chair/Editor-in-Chief role; accountable for policy changes, repo-wide configuration, logs |
 
 ## How to contribute or propose changes
 
