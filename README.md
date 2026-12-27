@@ -45,6 +45,16 @@ Summary of the way GitHub sets up Permissions
 
 4. Write an issue, submit a pull request. Leads will help make this as painless as possible. We appreciate your time, energy, and enthusiasm!
 
+### We Suggest These Labels for your Issue and Pull Request Contributions
+
+| Label | Meaning | Implication for a Merge |
+| --- | --- | --- |
+| normative | Alters conformance or behavior | Requires changelog and formal review |
+| editorial | Fixes format or language only | May follow a fast-track merge path |
+| awaiting-IP-review | Under patent disclosure or legal review | Merging is blocked until review concludes |
+| ready-for-WG-approval | Proposal is stable and awaiting group decision | Requires WG chair or designated threshold signoff |
+| blocked | Stalled by dependency, open question, or objection | Cannot proceed until resolved |
+
 ## Summary of the specification lifecycle (draft, ratified, archived)
 
 | Proposal | Drafting | Review and Consensus | Ratification | Publication and Maintenance |
