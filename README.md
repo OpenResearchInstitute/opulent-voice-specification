@@ -1,2 +1,3 @@
-# Opulent_Voice_Standard
-Opulent Voice digital communications protocol standard and documentation
+# Opulent Voice Specification Standards Work
+
+Opulent Voice digital communications protocol specification and documentation. 
